@@ -5,7 +5,7 @@ import studio.buttonforge.document.appearance.BlendMode
 import studio.buttonforge.document.appearance.StrokeCap
 import studio.buttonforge.document.appearance.StrokeJoin
 
-/** Android Studio's own vector format (res/drawable/*.xml). Dash patterns, blend modes and effects cannot be expressed. */
+/** Android Studio's own vector format (XML files in res/drawable). Dash patterns, blend modes and effects cannot be expressed. */
 internal object AndroidVectorWriter {
     private const val TARGET = "VectorDrawable"
 
